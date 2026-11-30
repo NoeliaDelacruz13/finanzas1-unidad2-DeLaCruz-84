@@ -9,7 +9,7 @@ from pathlib import Path
 from datetime import datetime, timezone, timedelta
 
 # Parametros fijos de consulta
-FECHA_INICIO = '2021-1'
+FECHA_INICIO = '2006-1'
 FECHA_CORTE = '2025-12'
 CODIGO = '2024200497C'
 SERIES = ['PN01271PM', 'PN01286PM', 'PN01216PM']
