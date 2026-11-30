@@ -1,0 +1,45 @@
+{
+  "filas": 240,
+  "nulos": {
+    "periodo": 0,
+    "ipc_mensual_pct": 0,
+    "ipm_mensual_pct": 0,
+    "tipo_cambio_fin_mes": 0,
+    "fecha": 0
+  },
+  "duplicados": 0,
+  "periodos_duplicados": 0,
+  "meses_faltantes": 0,
+  "meses_fuera_rango": 0,
+  "valores_no_finitos": 0,
+  "orden_original": false,
+  "trimestres": 80,
+  "atipicos_iqr": {
+    "ipc_mensual_pct": [
+      "2008-03",
+      "2017-03",
+      "2022-03",
+      "2022-06",
+      "2023-03"
+    ],
+    "ipm_mensual_pct": [
+      "2008-06",
+      "2008-08",
+      "2009-01",
+      "2009-02",
+      "2021-03",
+      "2021-06",
+      "2021-07",
+      "2021-08",
+      "2022-03",
+      "2022-05",
+      "2022-07",
+      "2022-12"
+    ],
+    "tipo_cambio_fin_mes": []
+  },
+  "tratamiento_atipicos": "Identificados mediante IQR; conservados sin modificacion",
+  "ipc_cobertura": "Lima Metropolitana",
+  "tipo_cambio": "Interbancario promedio de fin de periodo",
+  "agregacion": "IPC e IPM: capitalizacion de variaciones mensuales; tipo de cambio: ultimo mes"
+}
