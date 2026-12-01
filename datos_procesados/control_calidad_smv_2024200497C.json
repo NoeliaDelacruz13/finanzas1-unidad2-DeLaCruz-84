@@ -1,0 +1,161 @@
+{
+    "proyecto": "Finanzas I - Unidad II - Tema 84",
+    "codigo": "2024200497C",
+    "fuente": "SMV",
+    "periodo": "2006-2025",
+    "fecha_procesamiento": "2026-11-30T18:52:43.845785-05:00",
+    "archivos_crudos_leidos": 80,
+    "registros_crudos_leidos": 871944,
+    "empresas_seleccionadas": 14,
+    "observaciones_empresa_trimestre": 1052,
+    "registros_financieros_seleccionados": 11046,
+    "cuentas_principales": [
+        "2D01ST",
+        "2D0201",
+        "2D02ST",
+        "2D0301",
+        "2D0302",
+        "2D03ST",
+        "2D07ST"
+    ],
+    "cuentas_complementarias": [
+        "2D0202",
+        "2D0203",
+        "2D0403",
+        "2D0404",
+        "2D0407"
+    ],
+    "duplicados_por_clave": 0,
+    "valores_nulos_cuentas_principales": {
+        "2D01ST": 0,
+        "2D0201": 0,
+        "2D02ST": 0,
+        "2D0301": 0,
+        "2D0302": 0,
+        "2D03ST": 0,
+        "2D07ST": 0
+    },
+    "observaciones_con_siete_cuentas": 1052,
+    "monedas_originales": {
+        "Soles": 1051,
+        "D lares": 1
+    },
+    "alertas_monetarias": 1,
+    "conciliacion_utilidad_bruta": {
+        "coincidencias_tolerancia_1": 1052,
+        "total": 1052
+    },
+    "conciliacion_utilidad_operativa": {
+        "coincidencias_tolerancia_1": 771,
+        "total": 1052
+    },
+    "conciliacion_operativa_con_2D0407": {
+        "coincidencias_tolerancia_1": 922,
+        "total": 1052,
+        "cuenta_2D0407_disponible": 1052
+    },
+    "cobertura_por_empresa": {
+        "20100055237": {
+            "empresa": "ALICORP S.A.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20100095450": {
+            "empresa": "LAIVE S.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20100113610": {
+            "empresa": "UNION DE CERVECERIAS PERUANAS BACKUS Y JOHNSTON S.A.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20100154308": {
+            "empresa": "SAN FERNANDO S.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2016,
+            "trimestres": 39,
+            "observaciones_completas": 39
+        },
+        "20100190797": {
+            "empresa": "LECHE GLORIA S.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20101024645": {
+            "empresa": "CORPORACION LINDLEY S.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2022,
+            "trimestres": 67,
+            "observaciones_completas": 67
+        },
+        "20104420282": {
+            "empresa": "AGROINDUSTRIAS AIB S.A.",
+            "primer_anio": 2009,
+            "ultimo_anio": 2025,
+            "trimestres": 66,
+            "observaciones_completas": 66
+        },
+        "20116225779": {
+            "empresa": "AGROINDUSTRIAS SAN JACINTO S.A.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20128915711": {
+            "empresa": "CERVECERIA SAN JUAN S.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20131823020": {
+            "empresa": "CASA GRANDE SOCIEDAD ANONIMA ABIERTA",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20131867744": {
+            "empresa": "CARTAVIO SOCIEDAD ANONIMA ABIERTA",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20132377783": {
+            "empresa": "AGROINDUSTRIAL LAREDO S.A.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20135948641": {
+            "empresa": "AGRO INDUSTRIAL PARAMONGA S.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        },
+        "20338054115": {
+            "empresa": "AUSTRAL GROUP S.A.A.",
+            "primer_anio": 2006,
+            "ultimo_anio": 2025,
+            "trimestres": 80,
+            "observaciones_completas": 80
+        }
+    },
+    "tipos_informacion": [
+        "Trimestral Individual"
+    ],
+    "datos_crudos_modificados": false
+}

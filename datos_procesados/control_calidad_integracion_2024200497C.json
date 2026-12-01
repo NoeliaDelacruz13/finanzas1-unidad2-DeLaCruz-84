@@ -1,0 +1,35 @@
+{
+    "proyecto": "Finanzas I - Unidad II - Tema 84",
+    "codigo": "2024200497C",
+    "fuentes": [
+        "BCRP",
+        "SMV"
+    ],
+    "periodo_estudio": "2006-2025",
+    "fecha_integracion": "2026-11-30T18:56:54.158666-05:00",
+    "registros_bcrp": 80,
+    "observaciones_smv": 1052,
+    "observaciones_integradas": 1052,
+    "empresas": 14,
+    "periodos_bcrp": 80,
+    "periodos_smv": 80,
+    "periodos_bcrp_sin_smv": [],
+    "duplicados_bcrp": 0,
+    "duplicados_smv": 0,
+    "duplicados_integrados": 0,
+    "registros_sin_correspondencia": 0,
+    "variables_macroeconomicas": [
+        "ipc_trimestral_pct",
+        "ipm_trimestral_pct",
+        "tipo_cambio_fin_trimestre",
+        "meses"
+    ],
+    "valores_nulos_macro": {
+        "ipc_trimestral_pct": 0,
+        "ipm_trimestral_pct": 0,
+        "tipo_cambio_fin_trimestre": 0,
+        "meses": 0
+    },
+    "metodo_integracion": "LEFT JOIN por periodo trimestral",
+    "datos_originales_modificados": false
+}

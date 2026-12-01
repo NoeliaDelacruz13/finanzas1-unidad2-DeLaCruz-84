@@ -2,3 +2,14 @@
 __pycache__/
 *.pyc
 .venv/
+# Archivos historicos originales SMV
+datos_crudos/smv_*.csv
+
+# Archivos temporales de Excel
+~$*.xlsx
+
+# Copias de seguridad
+*.bak
+
+# Archivos temporales
+*.tmp
